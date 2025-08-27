@@ -1,0 +1,68 @@
+body{
+background-image: Linear-gradient(to right, gray, lightblue);
+min-height: 100vh;
+display: flex;
+justify-content: center;
+align-items: center;
+margin:0;
+}
+
+.content{
+background-color: turquoise;
+padding: 3vw;
+border-radius: 1vw;
+box-shadow: 0 0 4vw rgba(0, 125, 0, 0.5);
+text-align: center;
+width: 80vw;
+max-width: 500px;
+}
+
+audio{
+width:100%;
+margin-top: 2vh;
+}
+
+#fileInput{
+width:100%;
+margin-top: 2vh;
+display:block;
+}
+
+.controls button{
+background-color: gray;
+color: white;
+border: none;
+padding: 1.5vw 3vw;
+font-size: 2vw;
+cursor: pointer;
+margin: 0 1vw;
+border-radius: 0.5vw;
+}
+
+.controls button:hover{
+background-color: green;
+color: white;
+}
+
+#playlist{
+list-style: none;
+padding: 0;
+margin-top: 2vh;
+max-height: 30vh;
+overflow-y: auto;
+text-align: left;
+}
+
+#playlist li{
+background-color: black;
+padding: 1vh 2vw;
+margin-bottom: 1vh;
+border-radius: 0.5vh;
+cursor: pointer;
+color: beige;
+}
+
+#playlist li.active{
+background-color: Beige;
+color: Black;
+}
